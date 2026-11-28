@@ -1,0 +1,91 @@
+# ============ VOUCHERY ============
+# Kolory: &e &6 &5 &c itd. + &l (pogrubienie). Hex: &#RRGGBB
+# Edytowac mozesz tu ALBO w grze: /voucher (panel admina)
+
+prefix: "&8[&6Vouchery&8] "
+
+# Nazwa i opis ksiazki. %rank% = nazwa rangi, %duration% = czas
+item-name: "&8» &7Voucher na rangę %rank%"
+lore:
+  - ""
+  - "&7Ranga: %rank%"
+  - "&7Czas: &f%duration%"
+  - ""
+  - "&eKliknij &6PPM&e, aby zrealizować!"
+
+redeem-title: "&a&lVOUCHER ZREALIZOWANY"
+redeem-subtitle: "&7Ranga %rank% &8- &f%duration%"
+
+messages:
+  no-permission: "&cNie masz uprawnień."
+  only-player: "&cTo polecenie tylko dla gracza."
+  reload: "&aPrzeładowano config."
+  list: "&7Dostępne vouchery: &f%list%"
+  usage: "&cUżycie: /voucher give <gracz> <id> [ilość] [dni]"
+  player-offline: "&cGracz jest offline."
+  unknown-voucher: "&cNie ma vouchera o ID &f%id%&c."
+  gave: "&aDano &f%amount%x &avoucher &f%id% &agraczowi &f%player%&a."
+  invalid-voucher: "&cTen voucher jest uszkodzony."
+  no-group: "&cGrupa LuckPerms &f%group% &cnie istnieje! Zgłoś to administracji."
+  redeemed: "&aZrealizowano voucher na rangę %rank% &7(%duration%)&a!"
+  redeemed-broadcast: "&6%player% &7zrealizował voucher na rangę %rank% &7(%duration%)&7!"
+  no-use-permission: "&cNie możesz używać voucherów."
+  input-prompt: "&e%prompt% &7(napisz &canuluj&7, aby przerwać)"
+  input-invalid: "&cNieprawidłowa wartość."
+  cancelled: "&7Anulowano."
+
+# days: 0 = ranga na stale
+# item-model: pod resource pack (vouchery:vip). Puste = wylaczone
+# custom-model-data: alternatywa dla starszych paczek (0 = wylaczone)
+# commands: dodatkowe komendy z konsoli po realizacji (%player%)
+vouchers:
+  vip:
+    name: "&e&lᴠɪᴘ"
+    group: vip
+    days: 30
+    material: BOOK
+    item-model: "vouchery:vip"
+    custom-model-data: 0
+    glow: true
+    broadcast: true
+    commands: []
+  svip:
+    name: "&6&lꜱᴠɪᴘ"
+    group: svip
+    days: 30
+    material: BOOK
+    item-model: "vouchery:svip"
+    custom-model-data: 0
+    glow: true
+    broadcast: true
+    commands: []
+  mvip:
+    name: "&5&lᴍᴠɪᴘ"
+    group: mvip
+    days: 30
+    material: BOOK
+    item-model: "vouchery:mvip"
+    custom-model-data: 0
+    glow: true
+    broadcast: true
+    commands: []
+  fire:
+    name: "&c&lꜰɪʀᴇ"
+    group: fire
+    days: 30
+    material: BOOK
+    item-model: "vouchery:fire"
+    custom-model-data: 0
+    glow: true
+    broadcast: true
+    commands: []
+  endzik:
+    name: "&5&lᴇɴᴅᴢɪᴋ"
+    group: endzik
+    days: 30
+    material: BOOK
+    item-model: "vouchery:endzik"
+    custom-model-data: 0
+    glow: true
+    broadcast: true
+    commands: []

@@ -1,0 +1,15 @@
+name: Vouchery
+version: 1.0.0
+main: pl.vouchery.VoucherPlugin
+api-version: '1.21'
+depend: [LuckPerms]
+description: Vouchery na rangi LuckPerms
+commands:
+  voucher:
+    description: Panel vouchery
+    aliases: [vouchery]
+permissions:
+  vouchery.admin:
+    default: op
+  vouchery.use:
+    default: true
